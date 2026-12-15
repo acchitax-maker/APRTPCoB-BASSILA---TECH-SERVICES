@@ -1,0 +1,19 @@
+{
+  "name": "APRTPCoB BASSILA – TECH SERVICES",
+  "short_name": "APRTPCoB Bassila",
+  "description": "Plateforme officielle des réparateurs de téléphones de Bassila.",
+  "lang": "fr-FR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#064e3b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/Screenshot_2026-12-15-00-19-06-39_7352322957d4404136654ef4adb64504.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
